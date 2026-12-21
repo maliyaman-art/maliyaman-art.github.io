@@ -8,7 +8,7 @@ window.SITE = {
   "name": "M.Ali Yaman",
   "fullName": "Muhammet Ali Yaman",
   "headline": "GUIDE TO MY VISION",
-  "headline_tr": "VİZYONUMA REHBER",
+  "headline_tr": "",
   "born": "04.10.2002, İstanbul",
   "location": "Frankfurt am Main / İstanbul",
   "currently": "Guest student, Städelschule, Frankfurt am Main",
