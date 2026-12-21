@@ -682,6 +682,14 @@ window.WORKS = [
         "src": "images/10-66/11.jpg",
         "alt": "Particle render of the black hole",
         "alt_tr": "Kara deliğin parçacık görüntüsü"
+      },
+      {
+        "src": "images/10-66/process/sketch-35-mxxb8mud.jpg",
+        "alt": ""
+      },
+      {
+        "src": "images/10-66/process/sketch-31-mxxb8udk.jpg",
+        "alt": ""
       }
     ],
     "status_tr": "Devam eden proje",
