@@ -49,7 +49,7 @@ window.SITE = {
         "text_tr": "Städelschule, Frankfurt am Main — Konuk öğrenci"
       },
       {
-        "year": "2026",
+        "year": "2021-2026",
         "text": "Marmara University, Faculty of Fine Arts, Department of Painting, İstanbul — BFA",
         "text_tr": "Marmara Üniversitesi, Güzel Sanatlar Fakültesi, Resim Bölümü, İstanbul — Lisans"
       }
