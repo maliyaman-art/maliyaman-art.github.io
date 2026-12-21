@@ -1,3 +1,10 @@
 .admin-backups/
 .claude/
 ARKADAS-ICIN-PROMPT.md
+
+# Admin panel and local server: only on this computer, never on the live site
+admin.html
+css/admin.css
+js/admin.js
+serve.ps1
+panel.ps1
