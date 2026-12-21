@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>/* tema + dil: sayfa çizilmeden önce */(function(){var d=document.documentElement;try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var l=localStorage.getItem("lang")||((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");d.dataset.theme=t;d.lang=l;}catch(e){d.dataset.theme="light";}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>About — M.Ali Yaman</title>
+  <meta name="description" content="About Muhammet Ali Yaman: statement, CV and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <header class="site-header wrap">
+    <a class="logo" href="index.html">M.Ali_YAMAN</a>
+    <nav class="nav" id="nav"></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="about">
+      <div>
+        <h1 id="about-name">Muhammet Ali Yaman</h1>
+        <dl class="facts" id="about-facts"></dl>
+        <p class="section-label" data-i18n="statement">Statement</p>
+        <div class="prose" id="about-text"></div>
+      </div>
+      <figure><img id="about-portrait" src="images/portrait.jpg" alt="Portrait"></figure>
+    </section>
+
+    <section id="cv" style="margin-bottom: clamp(48px, 8vw, 96px)"></section>
+  </main>
+
+  <footer class="site-footer wrap" id="footer"></footer>
+
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>/* tema + dil: sayfa çizilmeden önce */(function(){var d=document.documentElement;try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var l=localStorage.getItem("lang")||((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");d.dataset.theme=t;d.lang=l;}catch(e){d.dataset.theme="light";}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>M.Ali Yaman</title>
+  <meta name="description" content="Muhammet Ali Yaman — artist working with belief, ideology, time and reality through self-built technological installations.">
+  <meta property="og:title" content="M.Ali Yaman">
+  <meta property="og:description" content="Installations on belief, ideology, time and reality.">
+  <meta property="og:image" content="images/post-ruhban-26/03.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header class="site-header wrap">
+    <a class="logo" href="index.html">M.Ali_YAMAN</a>
+    <nav class="nav" id="nav"></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="landing">
+      <div class="landing-text">
+        <h1 class="landing-name" id="landing-name">Muhammet Ali Yaman</h1>
+        <p class="landing-line" id="landing-line"></p>
+        <p class="landing-meta"><span id="landing-loc"></span> &nbsp;/&nbsp; <a href="about.html" data-i18n="aboutContact">About &amp; contact →</a></p>
+      </div>
+      <img class="landing-sketch" id="landing-img" src="images/sketch-desk.jpg" alt="">
+    </section>
+
+    <section class="cats" id="categories"></section>
+  </main>
+
+  <footer class="site-footer wrap" id="footer"></footer>
+
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

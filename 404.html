@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>/* tema + dil: sayfa çizilmeden önce */(function(){var d=document.documentElement;try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var l=localStorage.getItem("lang")||((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");d.dataset.theme=t;d.lang=l;}catch(e){d.dataset.theme="light";}})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>404 — M.Ali Yaman</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <!-- absolute paths: this page is served for any missing address, at any depth -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="logo" href="/index.html">M.Ali_YAMAN</a>
+  </header>
+  <main class="wrap" style="padding:12vh 0">
+    <h1 class="page-title">404</h1>
+    <p class="page-intro" id="msg">This page doesn't exist. <a href="/index.html">Back to the home page →</a></p>
+  </main>
+  <script>
+    if (document.documentElement.lang === "tr")
+      document.getElementById("msg").innerHTML = 'Bu sayfa yok. <a href="/index.html">Ana sayfaya dön →</a>';
+  </script>
+</body>
+</html>
